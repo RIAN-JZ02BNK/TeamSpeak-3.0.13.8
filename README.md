@@ -1,4 +1,7 @@
 # TeamSpeak-3.0.13.8-Crack
+
+![Banner](https://ik.imagekit.io/hdh17gkbm5/BLOGGER/VPS/Windows%20xp.JPG)
+
 Teamspeak 3 server linux 
 
 1. TeamSpeak 3 server linux 3.0.13.8 Crack
